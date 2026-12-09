@@ -13,3 +13,4 @@ Grain_structure/all_grains.command
 Grain_structure/grain_gui.py
 spins*
 *.zip
+.DS_Store
