@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+gui_out/
+# old/loose artifacts and duplicates
+Grain_structure/mac_bin/
+Grain_structure/vampire-serial
+Grain_structure/vdc
+Grain_structure/*.pov
+Grain_structure/grain_*.png
+Grain_structure/all_grains.command
+Grain_structure/grain_gui.py
+spins*
+*.zip

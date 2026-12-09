@@ -1,0 +1,43 @@
+# ==========================================================
+# VAMPIRE 1-BIT VORONOI GRAIN-SIZE DEMO
+# One simulation box = one magnetic bit
+#
+# Keep the BIT size fixed.
+# Change ONLY create:voronoi-grain-size.
+# ==========================================================
+
+create:crystal-structure = sc
+create:voronoi-film
+
+# Voronoi grain geometry
+create:voronoi-size-variance = 0.10
+create:voronoi-random-seed = 12345
+create:voronoi-rounded-grains
+create:voronoi-rounded-grains-area = 0.90
+# Keep boundary spacing fixed
+create:voronoi-grain-spacing = 1.0 !nm
+
+# Crystal lattice
+dimensions:unit-cell-size-x = 2.73 !A
+dimensions:unit-cell-size-y = 2.73 !A
+dimensions:unit-cell-size-z = 3.85 !A
+
+material:file = material.mat
+
+# ----------------------------------------------------------
+# ONE BIT: FIXED SIZE
+# ----------------------------------------------------------
+dimensions:system-size-x = 30 !nm
+dimensions:system-size-y = 30 !nm
+dimensions:system-size-z = 10 !nm
+
+# ----------------------------------------------------------
+# EDIT ONLY THIS LINE
+# Examples: 3, 4, 6, 8, 10, 12 nm
+#
+# smaller value -> more grains in the same bit
+# larger value  -> fewer grains in the same bit
+# ----------------------------------------------------------
+create:voronoi-grain-size = 5.0 !nm
+
+

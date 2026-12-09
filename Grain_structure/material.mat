@@ -1,0 +1,11 @@
+# Single-material FePt for the 1-bit grain-size demo
+material:num-materials=1
+
+material[1]:material-name=FePt
+material[1]:damping-constant=0.05
+material[1]:exchange-matrix[1]=6.3e-21
+material[1]:atomic-spin-moment=3.23 !muB
+material[1]:uniaxial-anisotropy-constant=2.63e-22
+material[1]:material-element=Fe
+material[1]:minimum-height=0.0
+material[1]:maximum-height=1.0
