@@ -7,6 +7,13 @@
 |---|---|
 | ![Grain Structure](docs/screenshot_grain.png) | ![HAMR Writing](docs/screenshot_hamr.png) |
 
+### ตัวอย่างแอนิเมชัน HAMR Writing
+
+เลเซอร์เคลื่อนที่ไปตามแทร็กให้ความร้อนแก่เกรน แล้วหัวเขียนกลับทิศแมกนีไทเซชันเป็นบิตสลับสี
+(เกรน 8 nm, กระจาย 0.18, อุณหภูมิสูงสุด 760 K, สนาม 0.8 T, ความเร็ว 20 nm/ns, ความกว้างแทร็ก 25 nm)
+
+![HAMR Writing animation](docs/hamr_writing.gif)
+
 ## งานทั้ง 3 ส่วน
 
 | หน้า | ทำอะไร | พารามิเตอร์ที่ปรับได้ |
